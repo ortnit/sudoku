@@ -26,3 +26,4 @@ Do not add ADR, PRD, glossary, runbook, ownership, or generator structures unles
 - Do not install dependencies, release, or inspect secrets unless explicitly delegated.
 - After verified task-scoped changes, commit and push directly in small, traceable commits when the repository has a safe upstream.
 - Verify with repository-native checks and `git diff --check` before handoff.
+- Wording (Tobi 2026-12-04): use only plain common language, in chat, tickets, comments and docs. Spell out an abbreviation on first use.
